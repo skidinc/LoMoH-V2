@@ -9,6 +9,8 @@ A ChromeOS exploit that allows you to automatically disable all extensions inclu
 - wifi and policy restrictions will still be blocked
 - doesn't work on iBoss 
 - if you get a respondus error, do steps again, this a timing based exploit
+
+## Important Note: 
 - **This exploit is not a GUI panel exploit to manage extensions like Ingot, this will auto-matically disable all extensions, including other Lockdown Browser extensions** (just note, if other Lockdown Browser extensions you have installed get disabled, you cannot open any tests of that type of Lockdown Browser extension) 
 
 ## Requirements: 
