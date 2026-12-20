@@ -27,9 +27,9 @@ A ChromeOS exploit that allows you to automatically disable all extensions inclu
 - Go to "chrome://extensions". 
 
 ### Test URLs for the Lockdown Browser Extension: 
-IXL: "ixl.com/securetest". 
-SchoolCity: assign by a teacher. 
-AP Classroom/Collegeboard: assign by a teacher. 
+- IXL: "ixl.com/securetest". 
+- SchoolCity: assign by a teacher. 
+- AP Classroom/Collegeboard: assign by a teacher. 
 
 ### To Re-enable extensions: 
 - Restart computer, opening the test and closing won't enable them again. 
