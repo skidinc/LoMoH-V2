@@ -7,7 +7,7 @@ A ChromeOS exploit that allows you to automatically disable all extensions inclu
 - tested and works on any version of the Lockdown Browser extensions
 - tested only with the Lockdown Browser extension
 - wifi and policy restrictions will still be blocked
-- doesn't work on iBoss 
+- doesn't work on iBoss nor FortiClient
 - if you get a respondus error, do steps again, this a timing based exploit
 
 ## Important Note: 
